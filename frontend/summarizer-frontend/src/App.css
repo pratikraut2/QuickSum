@@ -1,0 +1,86 @@
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: #f2f5fa;
+  margin: 0;
+  padding: 0;
+}
+
+.app-container {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 32px 24px 24px 24px;
+  border-radius: 14px;
+  background: #fff;
+  box-shadow: 0 4px 24px rgba(70,109,213,0.07), 0 1.5px 6px rgba(70,109,213,0.08);
+}
+
+h1 {
+  margin-bottom: 24px;
+  font-size: 2.2rem;
+  letter-spacing: 1px;
+  color: #3553a1;
+}
+
+h2 {
+  margin-top: 10px;
+  font-size: 1.18rem;
+  color: #23405d;
+}
+
+textarea, input[type="file"] {
+  width: 100%;
+  margin: 10px 0;
+  font-size: 1rem;
+  border-radius: 4px;
+  border: 1px solid #cad8ea;
+  padding: 10px;
+  background: #f9fafc;
+  transition: border-color 0.2s;
+}
+
+textarea:focus, input[type="file"]:focus {
+  border: 1.5px solid #5272cc;
+  outline: none;
+}
+
+button {
+  padding: 8px 20px;
+  color: white;
+  background: #5272cc;
+  border: none;
+  border-radius: 4px;
+  font-size: 1rem;
+  cursor: pointer;
+  margin-top: 10px;
+  margin-bottom: 12px;
+  transition: background 0.18s;
+}
+button:disabled {
+  background: #a7b7de;
+  cursor: not-allowed;
+}
+
+.summary-box {
+  border: 1px solid #cbd4e1;
+  border-radius: 4px;
+  padding: 14px;
+  background: #f7fbff;
+  white-space: pre-line;
+  margin-top: 6px;
+  word-break: break-word;
+  color: #16304f;
+}
+
+@media (max-width: 700px) {
+  .app-container {
+    padding: 20px 6px;
+    border-radius: 0;
+  }
+  h1 {
+    font-size: 1.3rem;
+  }
+  textarea {
+    font-size: 0.95rem;
+  }
+}
+
